@@ -3,7 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>VietMark-TN V2.1 HSG — Phần mềm chấm thi trắc nghiệm OMR</title>
+  <meta name="description" content="Phần mềm chấm trắc nghiệm VietMark-TN V2.1 — Chấm trên file phiếu đã quét dạng PDF chuẩn Công văn 1239 (2025) của Bộ GD&amp;ĐT, xuất kết quả Excel và PDF." />
+  <title>VietMark-TN V2.1 — Phần mềm chấm thi trắc nghiệm OMR</title>
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
@@ -12,7 +13,7 @@
     <div class="container nav-inner">
       <a href="#top" class="brand">
         <span class="brand-badge">VM</span>
-        <span class="brand-text">VietMark-TN <strong>V2.1 HSG</strong></span>
+        <span class="brand-text">VietMark-TN <strong>V2.1</strong> <span class="brand-sub">- PHẦN MỀM CHẤM TRẮC NGHIỆM</span></span>
       </a>
       <button class="nav-toggle" id="navToggle" aria-label="Mở menu">☰</button>
       <nav class="nav-links" id="navLinks">
@@ -20,7 +21,7 @@
         <a href="#workflow">Quy trình</a>
         <a href="#sheets">Mẫu phiếu</a>
         <a href="#about">Tác giả</a>
-        <a href="#contact" class="btn btn-sm btn-accent">Liên hệ</a>
+        <a href="https://drive.google.com/drive/folders/1py3_Gsp8Vbo2QhRouxU2zXyC721m35h0" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-accent">Download</a>
       </nav>
     </div>
   </header>
@@ -29,11 +30,24 @@
   <section class="hero" id="top">
     <div class="container hero-grid">
       <div class="hero-content">
-        <span class="pill">Phiên bản 2.1 HSG • Windows Desktop</span>
+        <div class="hero-download">
+          <a
+            href="https://drive.google.com/drive/folders/1py3_Gsp8Vbo2QhRouxU2zXyC721m35h0"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-download"
+          >
+            ⬇ Download VietMark-TN V2.1
+          </a>
+        </div>
+        <span class="pill">Phiên bản 2.1 • Windows Desktop</span>
         <h1>Chấm thi trắc nghiệm tự động, chính xác &amp; trực quan</h1>
+        <div class="hero-preview">
+          <img src="images/hero-preview.jpg" alt="Giao diện phần mềm chấm trắc nghiệm VietMark-TN V2.1 và xử lý file PDF" />
+        </div>
         <p class="hero-desc">
-          <strong>VietMark-TN V2.1 HSG</strong> hỗ trợ chấm phiếu trả lời trắc nghiệm từ file PDF/ảnh
-          theo chuẩn <strong>Công văn 1239 (2025) của Bộ GD&amp;ĐT</strong> và mẫu <strong>Phiếu TN HSG</strong>,
+          <strong>VietMark-TN V2.1</strong> hỗ trợ chấm phiếu trả lời trắc nghiệm từ file PDF/ảnh
+          theo chuẩn <strong>Công văn 1239 (2025) của Bộ GD&amp;ĐT</strong>,
           tích hợp quản lý thí sinh, hậu kiểm trực quan và ghép điểm đa môn tự động.
         </p>
         <div class="hero-actions">
@@ -74,7 +88,7 @@
           <div class="mockup-body">
             <div class="mockup-card">
               <div class="mockup-label">Kỳ thi đang mở</div>
-              <div class="mockup-value">Kỳ KSCLlần 1 2026</div>
+              <div class="mockup-value">Kỳ KSCL lần 1 2026</div>
             </div>
             <div class="mockup-row">
               <div class="mockup-mini">
@@ -101,7 +115,7 @@
     <div class="container">
       <div class="section-head">
         <h2>Tính năng nổi bật</h2>
-        <p>Thiết kế tối ưu cho giáo viên, hội đồng chấm thi THPT và các kỳ thi Học sinh giỏi.</p>
+        <p>Thiết kế tối ưu cho giáo viên và hội đồng chấm thi THPT.</p>
       </div>
       <div class="cards-grid">
         <article class="card">
@@ -154,7 +168,7 @@
         <div class="step">
           <div class="step-num">02</div>
           <h3>Cấu hình phiếu &amp; đáp án</h3>
-          <p>Chọn mẫu phiếu (CV 1239 Bộ GD&amp;ĐT hoặc HSG Phú Thọ), cài đặt thang điểm và nhập đáp án các mã đề.</p>
+          <p>Chọn mẫu phiếu chuẩn Công văn 1239 (Bộ GD&amp;ĐT 2025), cài đặt thang điểm và nhập đáp án các mã đề.</p>
         </div>
         <div class="step">
           <div class="step-num">03</div>
@@ -178,10 +192,6 @@
         <p>Tích hợp bộ tọa độ ROI chuẩn xác, sẵn sàng sử dụng ngay sau khi cài đặt.</p>
       </div>
       <div class="tabs-wrapper">
-        <div class="tab-buttons">
-          <button class="tab-btn active" data-tab="cv1239">Phiếu Bộ GD&amp;ĐT 2025 (CV 1239)</button>
-          <button class="tab-btn" data-tab="hsg">Phiếu TN HSG - Phú Thọ</button>
-        </div>
         <div class="tab-panel active" id="tab-cv1239">
           <h3>Mẫu phiếu theo Công văn 1239 (Bộ GD&amp;ĐT 2025)</h3>
           <ul>
@@ -189,15 +199,6 @@
             <li><strong>Phần I (Nhiều lựa chọn):</strong> 4 khối câu hỏi (40 câu trắc nghiệm A/B/C/D).</li>
             <li><strong>Phần II (Đúng / Sai):</strong> 8 câu hỏi lớn, mỗi câu gồm 4 ý a, b, c, d.</li>
             <li><strong>Phần III (Trả lời ngắn):</strong> 6 ô điền số/ký tự kết quả.</li>
-          </ul>
-        </div>
-        <div class="tab-panel" id="tab-hsg">
-          <h3>Mẫu phiếu Thi Học sinh giỏi (Phú Thọ)</h3>
-          <ul>
-            <li><strong>Thông tin định danh:</strong> Số báo danh (8 cột) &amp; Mã đề (4 cột).</li>
-            <li><strong>Phần I (Nhiều lựa chọn):</strong> 5 khối câu hỏi mở rộng cho đề thi HSG.</li>
-            <li><strong>Phần II (Đúng / Sai):</strong> 10 câu hỏi lớn (mỗi câu 4 ý Đúng/Sai).</li>
-            <li><strong>Phần III (Trả lời ngắn):</strong> 12 ô điền kết quả trả lời ngắn.</li>
           </ul>
         </div>
       </div>
@@ -210,7 +211,7 @@
       <div>
         <h2>Thông tin phát triển</h2>
         <p>
-          Phần mềm <strong>VietMark-TN V2.1 HSG</strong> được nghiên cứu và phát triển bởi
+          Phần mềm <strong>VietMark-TN V2.1</strong> được nghiên cứu và phát triển bởi
           <strong>Nguyễn Ngọc Sơn</strong> — Trường <strong>THPT Hùng Vương, Phú Thọ</strong>.
         </p>
         <p class="muted">
@@ -226,7 +227,7 @@
   <!-- Footer -->
   <footer class="footer">
     <div class="container footer-inner">
-      <span>© 2026 VietMark-TN V2.1 HSG — Nguyễn Ngọc Sơn (THPT Hùng Vương, Phú Thọ)</span>
+      <span>© 2026 VietMark-TN V2.1 — Nguyễn Ngọc Sơn (THPT Hùng Vương, Phú Thọ)</span>
       <span>Phiên bản giao diện giới thiệu đơn giản</span>
     </div>
   </footer>
