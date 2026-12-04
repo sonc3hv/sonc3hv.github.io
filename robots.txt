@@ -1,4 +1,3 @@
 User-agent: *
 Allow: /
-
 Sitemap: https://sonc3hv.github.io/sitemap.xml
